@@ -10,7 +10,7 @@
 </div>
 
 - 🏗️ I design **event-driven microservices** and **cloud-native platforms** with Spring Boot, Kafka and Kubernetes
-- 👥 Led a team of 5 engineers as Tech Lead at **Solutions by STC**, owning architecture, code reviews and mentorship
+- 👥 Tech Lead at **Solutions by STC**, owning architecture, code reviews and mentorship
 - 📐 I apply **Clean Architecture**, **Domain-Driven Design** and **CQRS** to reduce technical debt and speed up delivery
 - 🤖 Currently extending into **applied AI/ML**: deep learning, PyTorch and generative models (GANs)
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/elshaborymohammed)
